@@ -1,3 +1,4 @@
-Other languages: [Vietnamese](README_VI.md)
-##DOCUMENT FOR INTEGRATED SYSTEM INGAME SDK 1.0 
+[Tiếng việt]
 
+
+[English]
