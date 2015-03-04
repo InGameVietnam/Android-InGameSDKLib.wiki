@@ -54,7 +54,8 @@
     Trong trường hợp khi hệ thống của Nhà phát triển không nhận được thông báo của hệ thống Ingame hoặc hệ thống Ingame gởi sang hệ thống Nhà phát triển nhưng không thành công, hệ thống Ingame sẽ ngay lập tức gửi lại thông báo đó 2 lần và nếu vẫn không thành công, hệ thống Ingame sẽ gọi lại 3 lần tiếp theo sau 5 phút.
 
 #####V. Xác nhận giao dịch
-1. <b>Tại sao phải xác nhận giao dịch?</b>
+<b>Tại sao phải xác nhận giao dịch?</b>
 
-    Các giao dịch khi hệ thống Ingame gọi sang hệ thống của Nhà phát triển (callback_url) để thông báo đã được bảo mật 1 phần nhờ việc tính và so sánh giá trị hash.
-    Trong trường hợp ứng dụng bị lộ thông tin về app_secret và callback_url (thông qua dịch ngược mã nguồn hoặc 1 lý do nào đó), việc giả mạo các giao dịch là hoàn toàn có thể xảy ra.
+Các giao dịch khi hệ thống Ingame gọi sang hệ thống của Nhà phát triển ```(callback_url)``` để thông báo đã được bảo mật 1 phần nhờ việc tính và so sánh giá trị hash.
+
+Trong trường hợp ứng dụng bị lộ thông tin về ```app_secret``` và ```callback_url``` (thông qua dịch ngược mã nguồn hoặc 1 lý do nào đó), việc giả mạo các giao dịch là hoàn toàn có thể xảy ra.
