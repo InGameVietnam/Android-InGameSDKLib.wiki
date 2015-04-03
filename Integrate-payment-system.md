@@ -1,6 +1,6 @@
 #####I. Operating model
 
-![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/diagram_zpsnugkogzh.png)
+![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/Capture_zpsqrosvcns.png)
 
          
 #####II. Methods and face values to charge
@@ -54,7 +54,7 @@ In case that information about ```client_secret``` and ```(callback_url)``` of a
 ```transaction_id```: String (The transaction code needs to be verified)<br/>
 ```app_id```: String<br/>
 <b>Response data type</b>: JSON<br/>
-    ```status```: Integer (Transaction state: 1 - successful, 0 - fails or not exists)<br/>
+    ```status```: Integer (Transaction state: 1 - successful, 0 - fails or not exists, 99 - The system can not query at this time.)<br/>
     ```data```: Object (Transaction info)<br/>
     ```data.transaction_id```: String (Transaction code)<br/>
     ```data.type```: String (Transaction type: CARD, BANK, GOOGLE_PLAY)<br/>
