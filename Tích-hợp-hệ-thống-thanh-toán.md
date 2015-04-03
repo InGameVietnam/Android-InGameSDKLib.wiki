@@ -1,6 +1,6 @@
 #####I. Mô hình hoạt động
 <br/>
-![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/diagram_zpsnugkogzh.png)
+![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/Capture_zpsqrosvcns.png)
          
 #####II. Các hình thức và mệnh giá thanh toán
 1. <b>Thẻ cào</b>: Là hình thức thanh toán cho phép tài khoản sử dụng các loại thẻ cào của nhà mạng (Viettel, MobiFone, VinaPhone) hoặc nhà phát hành (Gate, Vcoin, Zing) để thanh toán cho ứng dụng của Nhà phát triển.
