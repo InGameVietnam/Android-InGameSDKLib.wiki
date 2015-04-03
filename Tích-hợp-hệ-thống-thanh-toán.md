@@ -43,13 +43,14 @@ Trong trường hợp ứng dụng bị lộ thông tin về ```app_secret``` v�
 
  2/ <b>Mô tả API payment/confirm </b>
 
-<b>Đường dẫn</b>: https://api.ingame.com/confirm<br/>
-<b>Phương thức gửi dữ liệu</b>: HTTP/POST<br/>
+<b>Đường dẫn</b>: http://api.ingamemobi.com/sdk/confirm?transaction_id=TRANSACTION_ID&app_id=APP_ID<br/>
+<b>Phương thức gửi dữ liệu</b>: HTTP/GET<br/>
 <b>Danh sách tham số</b>:<br/>
 ```transaction_id```: String (Mã giao dịch muốn xác nhận)<br/>
 ```app_id```: String<br/>
 <b>Định dạng dữ liệu trả về</b>: JSON<br/>
-    ```status```: Integer (Trạng thái giao dịch: 1 - Giao dịch thành công, 0 - Giao dịch thất bại hoặc không tồn tại)<br/>
+    ```status```: Integer (Trạng thái giao dịch: 0 - Truy vấn thành công,
+1 - Dữ liệu truy vấn không chính xác, 99 - Hệ thống không thể truy vấn vào thời điểm này.)<br/>
     ```data```: Object (Thông tin giao dịch)<br/>
     ```data.transaction_id```: String (Mã giao dịch)<br/>
     ```data.type```: String (Loại giao dịch: CARD, BANK, GOOGLE_PLAY)<br/>
