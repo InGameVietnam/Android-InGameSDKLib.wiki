@@ -2,26 +2,8 @@
 
 ![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/diagram_zpsnugkogzh.png)
 
-#####II. Describe API payment/confirm
-<br/>
-<b>URL</b>: https://api.ingame.com/confirm<br/>
-<b>Data method</b>: HTTP/POST<br/>
-<b>Parameters</b>:<br/>
-    ```transaction_id```: String (The transaction code needs to be verified)<br/>
-    ```app_id```: String<br/>
-<b>Response data type</b>: JSON<br/>
-        ```status```: Integer (Transaction state: 0 - successful, 1 - fails or not exists)<br/>
-        ```data```: Object (Transaction info)<br/>
-        ```data.transaction_id```: String (Transaction code)<br/>
-        ```data.type```: String (Transaction type: CARD, BANK, GOOGLE_PLAY)<br/>
-        ```data.amount```: Float (Amount of transaction)<br/>
-        ```data.currency```: String (Currency - VND, USD, ...)<br/>
-        ```data.game_order```: String (Transaction code is created by Developer)<br/>
-        ```data.time```: String (Transaction time)<br/>
-
-
          
-#####III. Methods and face values to charge
+#####II. Methods and face values to charge
 1. <b>Phone card</b>: Is a payment method that allows users to use Cards of vendors (Viettel, MobiFone, VinaPhone) or issuers (FPT, VNPTEpay) to pay for developers’ applications.
 
    <b>  List of face value (for all types of card):</b>
@@ -43,7 +25,7 @@
     
     Face value complies with Google Play regulations.
 
-#####IV. Instant payment notification
+#####III. Instant payment notification
 1. <b>What is Instant Payment Notification - IPN ?</b>
 
     As soon as users finish transaction in system, Ingame will send Payment Notification to Developer’s system.
@@ -57,10 +39,29 @@
         
     In the case the Developer's system does not receive notification of system or Ingame's system sent to Developer's system fails. The system will immediately re-send it 2 times for each next 100 seconds till successful.
 
-#####V. Verify Transaction
-<b>Why must verify transaction?</b>
+#####IV. Verify Transaction
+1. <b>Why must verify transaction?</b>
  
  Transaction when Ingame calls to Developer’s system  ```(callback_url)``` in order to notify that it is partly protected based on calculating and comparing hash value.
 　　    
 In case that information about ```client_secret``` and ```(callback_url)``` of application is leaked (by translating wrong source code or by any reason), the fake transactions are possible.
+
+2. <b>Describe API payment/confirm</b>
+<br/>
+<b>URL</b>: https://api.ingame.com/confirm<br/>
+<b>Data method</b>: HTTP/POST<br/>
+<b>Parameters</b>:<br/>
+```transaction_id```: String (The transaction code needs to be verified)<br/>
+```app_id```: String<br/>
+<b>Response data type</b>: JSON<br/>
+    ```status```: Integer (Transaction state: 1 - successful, 0 - fails or not exists)<br/>
+    ```data```: Object (Transaction info)<br/>
+    ```data.transaction_id```: String (Transaction code)<br/>
+    ```data.type```: String (Transaction type: CARD, BANK, GOOGLE_PLAY)<br/>
+    ```data.amount```: Float (Amount of transaction)<br/>
+    ```data.currency```: String (Currency - VND, USD, ...)<br/>
+    ```data.game_order```: String (Transaction code is created by Developer)<br/>
+    ```data.time```: String (Transaction time)<br/>
+
+
    
