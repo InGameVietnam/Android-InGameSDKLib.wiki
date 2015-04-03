@@ -6,7 +6,11 @@
 #####2. Account information
 
 <b>URL:</b> http://api.ingamemobi.com/sdk/get_user_info?access_token=USER_ACCESS_TOKEN&user_id=USER_ID&app_id=APP_ID<br/>
-<b>Method:</b> GET<br/>
+<b>Method:</b> HTTP/GET<br/>
+<b>Parameters:</b><br/>
+```access_token:``` String (Access token issued by Ingame)<br/>
+```user_id:``` String (The id of user)<br/>
+```app_id:``` String (ID issued by Ingame)<br/>
 <b>Response Data Type</b>: JSON<br/>
 ```status```: Integer (Respone state)<br/>
 ```status = 0```: Query data inaccuracies.<br/>
