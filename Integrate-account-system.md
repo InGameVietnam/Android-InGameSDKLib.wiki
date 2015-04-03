@@ -9,8 +9,8 @@
 <b>Method:</b> GET<br/>
 <b>Response Data Type</b>: JSON<br/>
 ```status```: Integer (Respone state)<br/>
-```status = 0```: Query successful.<br/>
-```status = 1```: Query data inaccuracies.<br/>
+```status = 0```: Query data inaccuracies.<br/>
+```status = 1```: Query successful.<br/>
 ```status = 99```: The system can not query at this time.<br/>
 ```data```: Object (Data returned)<br/>
 ```data.username```: String (Username of account)<br/>
