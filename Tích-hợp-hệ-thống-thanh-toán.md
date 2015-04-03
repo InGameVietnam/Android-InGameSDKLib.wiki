@@ -33,6 +33,93 @@
 
     Tuỳ theo hình thức thanh toán mà tài khoản sử dụng, hệ thống Ingame sẽ gửi các thông báo khác nhau đến hệ thống của Nhà phát triển.
     Trong trường hợp khi hệ thống của Nhà phát triển không nhận được thông báo của hệ thống Ingame hoặc hệ thống Ingame gởi sang hệ thống Nhà phát triển nhưng không thành công, hệ thống Ingame sẽ ngay lập tức gửi lại thông báo đó 2 lần và nếu vẫn không thành công, hệ thống Ingame sẽ gọi lại 3 lần tiếp theo sau 100 giây.
+    
+    3.1. <b>Hình thức thanh toán Thẻ cào</b>
+    
+    a. <b> Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+b. <b>Tham số</b></br>
+
+- ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
+- ```app_id```: String (AppID được cấp bởi Ingame)
+- ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
+- ```transaction_type```: CARD (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```amount```: Float (Lượng tiền giao dịch)
+- ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
+- ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
+- ```country_code```: String (Mã quốc gia - VN)
+- ```response_time```:  String (Thời gian giao dịch)
+- ```user_id```: Integer (Số ID của người dùng)
+- ```username```: String (Tên của người dùng)
+- ```card_code```: String (Mã sô thẻ nạp)
+- ```card_serial```: String (Số sêri của thẻ nạp)
+- ```card_vendor```: String (Nhà cung cấp: VIETTEL- Viettel mobile card, VINAPHONE – VinaPhone mobile card, MOBIFONE – MobiFone mobile card, FPT - FPT Gate Card, VNPTEPAY – MegaCard)
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + card_code + card_serial + card_vendor + client_secret);```
+
+3.2. <b>Hình thức thanh toán Internet Banking</b>
+    
+a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+b. <b>Tham số</b></br>
+- ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
+- ```app_id```: String (AppID được cấp bởi Ingame)
+- ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
+- ```transaction_type```: CARD (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```amount```: Float (Lượng tiền giao dịch)
+- ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
+- ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
+- ```country_code```: String (Mã quốc gia - VN)
+- ```response_time```:  String (Thời gian giao dịch)
+- ```user_id```: Integer (Số ID của người dùng)
+- ```username```: String (Tên của người dùng)
+- ```bank_id```: String (Số id của ngân hàng)
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + bank_id + client_secret);```
+
+3.3. <b>Hình thức thanh toán qua Google Play</b>
+    
+a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+b. <b>Tham số</b></br>
+- ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
+- ```app_id```: String (AppID được cấp bởi Ingame)
+- ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
+- ```transaction_type```: CARD (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```amount```: Float (Lượng tiền giao dịch)
+- ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
+- ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
+- ```country_code```: String (Mã quốc gia - VN)
+- ```response_time```:  String (Thời gian giao dịch)
+- ```user_id```: Integer (Số ID của người dùng)
+- ```username```: String (Tên của người dùng)
+- ```google_id```: String (Số id của tài khoản google người dùng)
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + google_id + client_secret);```
+
+3.4. <b>Hình thức thanh toán qua Google Play</b>
+    
+a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+b. <b>Tham số</b></br>
+- ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
+- ```app_id```: String (AppID được cấp bởi Ingame)
+- ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
+- ```transaction_type```: CARD (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```amount```: Float (Lượng tiền giao dịch)
+- ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
+- ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
+- ```country_code```: String (Mã quốc gia - VN)
+- ```response_time```:  String (Thời gian giao dịch)
+- ```user_id```: Integer (Số ID của người dùng)
+- ```username```: String (Tên của người dùng)
+- ```apple_id```: String (Số id của tài khoản apple người dùng)
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + apple_id + client_secret);```
 
 #####IV. Xác nhận giao dịch
  1/ <b>Tại sao phải xác nhận giao dịch?</b>
