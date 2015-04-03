@@ -39,6 +39,91 @@
         
     In the case the Developer's system does not receive notification of system or Ingame's system sent to Developer's system fails. The system will immediately re-send it 2 times for each next 100 seconds till successful.
 
+3.1. <b>Card Payment Method</b>
+
+a. <b> Protocol</b>: HTTP/GET<br/>
+b. <b>Parameters</b></br>
+- ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
+- ```app_id```: String (AppID issued by Ingame)
+- ```transaction_id```: String (Transaction ID on Ingame system, Developer can use this ID to verify transaction)
+- ```transaction_type```: CARD (Transaction type) 
+- ```amount```: Float (Amount of transaction)
+- ```currency```: String (Currency - VND, USD, ...)
+- ```game_order```: String (Transaction code is created by Developer)
+- ```country_code```: String (Country code - VN)
+- ```response_time```:  String (Transaction time)
+- ```user_id```: Integer (The ID of user)
+- ```username```: String (The username of user)
+- ```card_code```: String (Card's code)
+- ```card_serial```: String (Card's serial)
+- ```card_vendor```: String (Card provider: VIETTEL- Viettel mobile card, VINAPHONE – VinaPhone mobile card, MOBIFONE – MobiFone mobile card, FPT - FPT Gate Card, VNPTEPAY – MegaCard)
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + card_code + card_serial + card_vendor + client_secret);```
+
+3.2. <b>Internet Banking Payment Method</b>
+
+a. <b> Protocol</b>: HTTP/GET<br/>
+b. <b>Parameters</b></br>
+- ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
+- ```app_id```: String (AppID issued by Ingame)
+- ```transaction_id```: String (Transaction ID on Ingame system, Developer can use this ID to verify transaction)
+- ```transaction_type```: BANK (Transaction type) 
+- ```amount```: Float (Amount of transaction)
+- ```currency```: String (Currency - VND, USD, ...)
+- ```game_order```: String (Transaction code is created by Developer)
+- ```country_code```: String (Country code - VN)
+- ```response_time```:  String (Transaction time)
+- ```user_id```: Integer (The ID of user)
+- ```username```: String (The username of user)
+- ```bank_id```: String (The id of bank)
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + bank_id + client_secret);```
+
+3.3. <b>Google Play Payment Method</b>
+
+a. <b> Protocol</b>: HTTP/GET<br/>
+b. <b>Parameters</b></br>
+- ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
+- ```app_id```: String (AppID issued by Ingame)
+- ```transaction_id```: String (Transaction ID on Ingame system, Developer can use this ID to verify transaction)
+- ```transaction_type```: BANK (Transaction type) 
+- ```amount```: Float (Amount of transaction)
+- ```currency```: String (Currency - VND, USD, ...)
+- ```game_order```: String (Transaction code is created by Developer)
+- ```country_code```: String (Country code - VN)
+- ```response_time```:  String (Transaction time)
+- ```user_id```: Integer (The ID of user)
+- ```username```: String (The username of user)
+- ```google_id```: String (The id of user's google account )
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + google_id + client_secret);```
+
+3.4. <b>Apple Payment Method</b>
+
+a. <b> Protocol</b>: HTTP/GET<br/>
+b. <b>Parameters</b></br>
+- ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
+- ```app_id```: String (AppID issued by Ingame)
+- ```transaction_id```: String (Transaction ID on Ingame system, Developer can use this ID to verify transaction)
+- ```transaction_type```: BANK (Transaction type) 
+- ```amount```: Float (Amount of transaction)
+- ```currency```: String (Currency - VND, USD, ...)
+- ```game_order```: String (Transaction code is created by Developer)
+- ```country_code```: String (Country code - VN)
+- ```response_time```:  String (Transaction time)
+- ```user_id```: Integer (The ID of user)
+- ```username```: String (The username of user)
+- ```apple_id```: String (The id of user's apple account )
+
+<b>Notes:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + apple_id + client_secret);```
 #####IV. Verify Transaction
 1. <b>Why must verify transaction?</b>
  
