@@ -9,8 +9,8 @@
 <b>Giao thức:</b> GET<br/>
 <b>Định dạng dữ liệu trả về</b>: JSON<br/>
 ```status```: Integer (trạng thái truy vấn)<br/>
-```status = 0```: Truy vấn thành công.<br/>
-```status = 1```: Dữ liệu truy vấn không chính xác.<br/>
+```status = 0```: Dữ liệu truy vấn không chính xác.<br/>
+```status = 1```: Truy vấn thành công.<br/>
 ```status = 99```: Hệ thống không thể truy vấn vào thời điểm này.<br/>
 ```data```: Object (Chi tiết dữ liệu trả về)<br/>
 ```data.username```: String (Tên sử dụng của tài khoản trên hệ thống)<br/>
