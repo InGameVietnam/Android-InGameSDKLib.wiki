@@ -6,7 +6,11 @@
 #####2. Thông tin tài khoản
 
 <b>Đường dẫn:</b> http://api.ingamemobi.com/sdk/get_user_info?access_token=USER_ACCESS_TOKEN&user_id=USER_ID&app_id=APP_ID<br/>
-<b>Giao thức:</b> GET<br/>
+<b>Giao thức:</b> HTTP/GET<br/>
+<b>Danh sách tham số:</b><br/>
+```access_token:``` String (Access token được cấp bởi Ingame)<br/>
+```user_id:``` String (ID của người dùng)<br/>
+```app_id:``` String (ID của ứng dụng được cấp bởi Ingame)<br/>
 <b>Định dạng dữ liệu trả về</b>: JSON<br/>
 ```status```: Integer (trạng thái truy vấn)<br/>
 ```status = 0```: Dữ liệu truy vấn không chính xác.<br/>
