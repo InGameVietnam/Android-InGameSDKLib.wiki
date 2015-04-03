@@ -5,7 +5,7 @@
 
 #####2. Thông tin tài khoản
 
-<b>Đường dẫn:</b> https://api.ingame.com/get_user_info?access_token=USER_ACCESS_TOKEN&user_id=USER_ID&app_id=APP_ID<br/>
+<b>Đường dẫn:</b> http://api.ingamemobi.com/sdk/get_user_info?access_token=USER_ACCESS_TOKEN&user_id=USER_ID&app_id=APP_ID<br/>
 <b>Giao thức:</b> GET<br/>
 <b>Định dạng dữ liệu trả về</b>: JSON<br/>
 ```status```: Integer (trạng thái truy vấn)<br/>
