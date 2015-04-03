@@ -35,26 +35,25 @@
     Trong trường hợp khi hệ thống của Nhà phát triển không nhận được thông báo của hệ thống Ingame hoặc hệ thống Ingame gởi sang hệ thống Nhà phát triển nhưng không thành công, hệ thống Ingame sẽ ngay lập tức gửi lại thông báo đó 2 lần và nếu vẫn không thành công, hệ thống Ingame sẽ gọi lại 3 lần tiếp theo sau 100 giây.
 
 #####IV. Xác nhận giao dịch
-<b>1. Tại sao phải xác nhận giao dịch?</b>
+ 1/ <b>Tại sao phải xác nhận giao dịch?</b>
 
 Các giao dịch khi hệ thống Ingame gọi sang hệ thống của Nhà phát triển ```(callback_url)``` để thông báo đã được bảo mật 1 phần nhờ việc tính và so sánh giá trị hash.
 
 Trong trường hợp ứng dụng bị lộ thông tin về ```app_secret``` và ```callback_url``` (thông qua dịch ngược mã nguồn hoặc 1 lý do nào đó), việc giả mạo các giao dịch là hoàn toàn có thể xảy ra.
 
-<b>2. Mô tả API payment/confirm </b>
+ 2/ <b>Mô tả API payment/confirm </b>
 
-<br/>
 <b>Đường dẫn</b>: https://api.ingame.com/confirm<br/>
 <b>Phương thức gửi dữ liệu</b>: HTTP/POST<br/>
 <b>Danh sách tham số</b>:<br/>
-    ```transaction_id```: String (Mã giao dịch muốn xác nhận)<br/>
-    ```app_id```: String<br/>
+```transaction_id```: String (Mã giao dịch muốn xác nhận)<br/>
+```app_id```: String<br/>
 <b>Định dạng dữ liệu trả về</b>: JSON<br/>
-        ```status```: Integer (Trạng thái giao dịch: 0 - Giao dịch thành công, 1 - Giao dịch thất bại hoặc không tồn tại)<br/>
-        ```data```: Object (Thông tin giao dịch)<br/>
-        ```data.transaction_id```: String (Mã giao dịch)<br/>
-        ```data.type```: String (Loại giao dịch: CARD, BANK, GOOGLE_PLAY)<br/>
-        ```data.amount```: Float (Giá trị giao dịch)<br/>
-        ```data.currency```: String (Đơn vị tiền tệ của giao dịch - VND, USD, ...)<br/>
-        ```data.game_order```: String (Mã giao dịch do Nhà phát triển cung cấp)<br/>
-        ```data.time```: String (Thời gian giao dịch)<br/>
+    ```status```: Integer (Trạng thái giao dịch: 1 - Giao dịch thành công, 0 - Giao dịch thất bại hoặc không tồn tại)<br/>
+    ```data```: Object (Thông tin giao dịch)<br/>
+    ```data.transaction_id```: String (Mã giao dịch)<br/>
+    ```data.type```: String (Loại giao dịch: CARD, BANK, GOOGLE_PLAY)<br/>
+    ```data.amount```: Float (Giá trị giao dịch)<br/>
+    ```data.currency```: String (Đơn vị tiền tệ của giao dịch - VND, USD, ...)<br/>
+    ```data.game_order```: String (Mã giao dịch do Nhà phát triển cung cấp)<br/>
+    ```data.time```: String (Thời gian giao dịch)<br/>
