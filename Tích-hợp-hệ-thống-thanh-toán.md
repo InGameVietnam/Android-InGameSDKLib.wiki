@@ -1,6 +1,6 @@
 #####I. Mô hình hoạt động
 <br/>
-![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/Picture14_zpsy2giz5yg.png)
+![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/diagram_zpsnugkogzh.png)
 
 #####II. Mô tả API payment/confirm
 <br/>
