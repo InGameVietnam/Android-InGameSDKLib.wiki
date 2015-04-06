@@ -57,6 +57,7 @@ b. <b>Parameters</b></br>
 - ```card_code```: String (Card's code)
 - ```card_serial```: String (Card's serial)
 - ```card_vendor```: String (Card provider: VIETTEL- Viettel mobile card, VINAPHONE – VinaPhone mobile card, MOBIFONE – MobiFone mobile card, FPT - FPT Gate Card, VNPTEPAY – MegaCard)
+- ```hash```: String (Secured hash code to confirm IPN is called by Ingame system)
 
 <b>Notes:</b>
 
@@ -78,6 +79,7 @@ b. <b>Parameters</b></br>
 - ```user_id```: Integer (The ID of user)
 - ```username```: String (The username of user)
 - ```bank_id```: String (The id of bank)
+- ```hash```: String (Secured hash code to confirm IPN is called by Ingame system)
 
 <b>Notes:</b>
 
@@ -99,6 +101,7 @@ b. <b>Parameters</b></br>
 - ```user_id```: Integer (The ID of user)
 - ```username```: String (The username of user)
 - ```google_id```: String (The id of user's google account )
+- ```hash```: String (Secured hash code to confirm IPN is called by Ingame system)
 
 <b>Notes:</b>
 
@@ -120,6 +123,7 @@ b. <b>Parameters</b></br>
 - ```user_id```: Integer (The ID of user)
 - ```username```: String (The username of user)
 - ```apple_id```: String (The id of user's apple account )
+- ```hash```: String (Secured hash code to confirm IPN is called by Ingame system)
 
 <b>Notes:</b>
 
