@@ -54,6 +54,7 @@ b. <b>Tham số</b></br>
 - ```card_serial```: String (Số sêri của thẻ nạp)
 - ```card_vendor```: String (Nhà cung cấp: VIETTEL- Viettel mobile card, VINAPHONE – VinaPhone mobile card, MOBIFONE – MobiFone mobile card, FPT - FPT Gate Card, VNPTEPAY – MegaCard)
 - ```hash```: String (Mã băm bảo mật nhằm xác nhận thông báo được gửi bởi hệ thống Ingame)
+
 <b>Ghi chú:</b>
 
 ```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + card_code + card_serial + card_vendor + client_secret);```
