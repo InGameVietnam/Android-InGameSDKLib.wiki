@@ -1,6 +1,6 @@
 #####I. Operating model
 
-![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/Capture_zpsqrosvcns.png)
+![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/fullsize_distr.jpg_zps85plq2sw.png)
 
          
 #####II. Methods and face values to charge
