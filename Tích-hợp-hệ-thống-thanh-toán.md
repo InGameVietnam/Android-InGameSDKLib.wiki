@@ -74,7 +74,7 @@ b. <b>Tham số</b></br>
 - ```response_time```:  String (Thời gian giao dịch)
 - ```user_id```: Integer (Số ID của người dùng)
 - ```username```: String (Tên của người dùng)
-- ```bank_id```: String (Số id của ngân hàng)
+- ```bank_id```: String (Mã phiên giao dịch do ngân hàng cung cấp)
 - ```hash```: String (Mã băm bảo mật nhằm xác nhận thông báo được gửi bởi hệ thống Ingame)
 
 <b>Ghi chú:</b>
@@ -96,7 +96,7 @@ b. <b>Tham số</b></br>
 - ```response_time```:  String (Thời gian giao dịch)
 - ```user_id```: Integer (Số ID của người dùng)
 - ```username```: String (Tên của người dùng)
-- ```google_id```: String (Số id của tài khoản google người dùng)
+- ```google_id```: String (Mã phiên giao dịch do google cung cấp)
 - ```hash```: String (Mã băm bảo mật nhằm xác nhận thông báo được gửi bởi hệ thống Ingame)
 
 <b>Ghi chú:</b>
@@ -118,7 +118,7 @@ b. <b>Tham số</b></br>
 - ```response_time```:  String (Thời gian giao dịch)
 - ```user_id```: Integer (Số ID của người dùng)
 - ```username```: String (Tên của người dùng)
-- ```apple_id```: String (Số id của tài khoản apple người dùng)
+- ```apple_id```: String (Mã phiên giao dịch do apple cung cấp)
 - ```hash```: String (Mã băm bảo mật nhằm xác nhận thông báo được gửi bởi hệ thống Ingame)
 
 <b>Ghi chú:</b>
