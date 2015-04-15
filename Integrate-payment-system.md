@@ -78,7 +78,7 @@ b. <b>Parameters</b></br>
 - ```response_time```:  String (Transaction time)
 - ```user_id```: Integer (The ID of user)
 - ```username```: String (The username of user)
-- ```bank_id```: String (The id of bank)
+- ```bank_id```: String (The transaction id of bank)
 - ```hash```: String (Secured hash code to confirm IPN is called by Ingame system)
 
 <b>Notes:</b>
@@ -100,7 +100,7 @@ b. <b>Parameters</b></br>
 - ```response_time```:  String (Transaction time)
 - ```user_id```: Integer (The ID of user)
 - ```username```: String (The username of user)
-- ```google_id```: String (The id of user's google account )
+- ```google_id```: String (The google order id)
 - ```hash```: String (Secured hash code to confirm IPN is called by Ingame system)
 
 <b>Notes:</b>
@@ -122,7 +122,7 @@ b. <b>Parameters</b></br>
 - ```response_time```:  String (Transaction time)
 - ```user_id```: Integer (The ID of user)
 - ```username```: String (The username of user)
-- ```apple_id```: String (The id of user's apple account )
+- ```apple_id```: String (The apple transaction id )
 - ```hash```: String (Secured hash code to confirm IPN is called by Ingame system)
 
 <b>Notes:</b>
