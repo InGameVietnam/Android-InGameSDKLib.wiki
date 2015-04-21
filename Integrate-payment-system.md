@@ -137,8 +137,8 @@ In case that information about ```client_secret``` and ```(callback_url)``` of a
 
 2. <b>Describe API payment/confirm</b>
 <br/>
-<b>URL</b>: http://api.ingamemobi.com/sdk/confirm?transaction_id=TRANSACTION_ID&app_id=APP_ID<br/>
-<b>Data method</b>: HTTP/GET<br/>
+<b>URL</b>: http://api.ingamemobi.com/sdk/confirm<br/>
+<b>Data method</b>: HTTP/POST<br/>
 <b>Parameters</b>:<br/>
 ```transaction_id```: String (The transaction code needs to be verified)<br/>
 ```app_id```: String<br/>
