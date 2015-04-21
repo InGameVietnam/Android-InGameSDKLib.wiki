@@ -134,7 +134,7 @@ Trong trường hợp ứng dụng bị lộ thông tin về ```app_secret``` v�
 
  2/ <b>Mô tả API payment/confirm </b>
 
-<b>Đường dẫn</b>: http://api.ingamemobi.com/sdk/confirm<br/>
+<b>Đường dẫn</b>: https://api.ingamemobi.com/sdk/confirm<br/>
 <b>Phương thức gửi dữ liệu</b>: HTTP/POST<br/>
 <b>Danh sách tham số</b>:<br/>
 ```transaction_id```: String (Mã giao dịch muốn xác nhận)<br/>
