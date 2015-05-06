@@ -61,7 +61,7 @@ b. <b>Parameters</b></br>
 
 <b>Notes:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + card_code + card_serial + card_vendor + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + card_code + card_serial + card_vendor + app_secret);```
 
 3.2. <b>Internet Banking Payment Method</b>
 
@@ -83,7 +83,7 @@ b. <b>Parameters</b></br>
 
 <b>Notes:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + bank_id + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + bank_id + app_secret);```
 
 3.3. <b>Google Play Payment Method</b>
 
@@ -105,7 +105,7 @@ b. <b>Parameters</b></br>
 
 <b>Notes:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + google_id + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + google_id + app_secret);```
 
 3.4. <b>Apple Payment Method</b>
 
@@ -127,13 +127,13 @@ b. <b>Parameters</b></br>
 
 <b>Notes:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + apple_id + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + apple_id + app_secret);```
 #####IV. Verify Transaction
 1. <b>Why must verify transaction?</b>
  
  Transaction when Ingame calls to Developer’s system  ```(callback_url)``` in order to notify that it is partly protected based on calculating and comparing hash value.
 　　    
-In case that information about ```client_secret``` and ```(callback_url)``` of application is leaked (by translating wrong source code or by any reason), the fake transactions are possible.
+In case that information about ```app_secret``` and ```(callback_url)``` of application is leaked (by translating wrong source code or by any reason), the fake transactions are possible.
 
 2. <b>Describe API payment/confirm</b>
 <br/>
