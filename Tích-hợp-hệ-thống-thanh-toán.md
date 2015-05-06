@@ -57,7 +57,7 @@ b. <b>Tham số</b></br>
 
 <b>Ghi chú:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + card_code + card_serial + card_vendor + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + card_code + card_serial + card_vendor + app_secret);```
 
 3.2. <b>Hình thức thanh toán Internet Banking</b>
     
@@ -79,7 +79,7 @@ b. <b>Tham số</b></br>
 
 <b>Ghi chú:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + bank_id + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + bank_id + app_secret);```
 
 3.3. <b>Hình thức thanh toán qua Google Play</b>
     
@@ -101,7 +101,7 @@ b. <b>Tham số</b></br>
 
 <b>Ghi chú:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + google_id + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + google_id + app_secret);```
 
 3.4. <b>Hình thức thanh toán qua Google Play</b>
     
@@ -123,7 +123,7 @@ b. <b>Tham số</b></br>
 
 <b>Ghi chú:</b>
 
-```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + apple_id + client_secret);```
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + apple_id + app_secret);```
 
 #####IV. Xác nhận giao dịch
  1/ <b>Tại sao phải xác nhận giao dịch?</b>
