@@ -66,7 +66,7 @@ b. <b>Tham số</b></br>
 - ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
 - ```app_id```: String (AppID được cấp bởi Ingame)
 - ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
-- ```transaction_type```: CARD (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```transaction_type```: BANK (Loại giao dịch - Thẻ cào, Internet Banking,....) 
 - ```amount```: Float (Lượng tiền giao dịch)
 - ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
 - ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
@@ -88,7 +88,7 @@ b. <b>Tham số</b></br>
 - ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
 - ```app_id```: String (AppID được cấp bởi Ingame)
 - ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
-- ```transaction_type```: CARD (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```transaction_type```: GOOGLE (Loại giao dịch - Thẻ cào, Internet Banking,....) 
 - ```amount```: Float (Lượng tiền giao dịch)
 - ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
 - ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
@@ -103,14 +103,14 @@ b. <b>Tham số</b></br>
 
 ```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + google_id + app_secret);```
 
-3.4. <b>Hình thức thanh toán qua Google Play</b>
+3.4. <b>Hình thức thanh toán qua Apple Store</b>
     
 a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
 b. <b>Tham số</b></br>
 - ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
 - ```app_id```: String (AppID được cấp bởi Ingame)
 - ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
-- ```transaction_type```: CARD (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```transaction_type```: APPLE (Loại giao dịch - Thẻ cào, Internet Banking,....) 
 - ```amount```: Float (Lượng tiền giao dịch)
 - ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
 - ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
