@@ -7,3 +7,7 @@
 
 #####1. [Integrate account system](Integrate-account-system)
 #####2. [Integrate payment system](Integrate-payment-system)
+
+<b>[中文]</b>
+
+#####1. [集成支付系统](Integrate-account-system)
