@@ -3,14 +3,14 @@
 ![add](http://i757.photobucket.com/albums/xx212/ichirokudo/Ingame/Picture13_zpsc49xuyu3.png)
 
 
-#####2. Account information
+#####2. 请求地址
 
 <b>URL:</b> https://api.ingamemobi.com/sdk/get_user_info<br/>
-<b>Method:</b> HTTP/POST<br/>
-<b>Parameters:</b><br/>
-```access_token:``` String (Access token issued by Ingame)<br/>
-```user_id:``` String (The id of user)<br/>
-```app_id:``` String (ID issued by Ingame)<br/>
+<b>调用方式:</b> HTTP/POST<br/>
+<b>请求内容:</b><br/>
+```access_token:``` String---例如：618ff5e39c3de57add97546d5336d2c<br/>
+```user_id:``` String ---例如： ingame007<br/>
+```app_id:``` String---商务提供<br/>
 <b>Response Data Type</b>: JSON<br/>
 ```status```: Integer (Respone state)<br/>
 ```status = 0```: Query data inaccuracies.<br/>
