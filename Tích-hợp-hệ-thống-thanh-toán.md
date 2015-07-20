@@ -36,7 +36,7 @@
     
     3.1. <b>Hình thức thanh toán Thẻ cào</b>
     
-    a. <b> Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+    a. <b> Phương thức gởi dữ liệu</b>: HTTP/POST<br/>
 b. <b>Tham số</b></br>
 
 - ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
@@ -61,7 +61,7 @@ b. <b>Tham số</b></br>
 
 3.2. <b>Hình thức thanh toán Internet Banking</b>
     
-a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+a. <b>Phương thức gởi dữ liệu</b>: HTTP/POST<br/>
 b. <b>Tham số</b></br>
 - ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
 - ```app_id```: String (AppID được cấp bởi Ingame)
@@ -83,7 +83,7 @@ b. <b>Tham số</b></br>
 
 3.3. <b>Hình thức thanh toán qua Google Play</b>
     
-a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+a. <b>Phương thức gởi dữ liệu</b>: HTTP/POST<br/>
 b. <b>Tham số</b></br>
 - ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
 - ```app_id```: String (AppID được cấp bởi Ingame)
@@ -105,7 +105,7 @@ b. <b>Tham số</b></br>
 
 3.4. <b>Hình thức thanh toán qua Apple Store</b>
     
-a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+a. <b>Phương thức gởi dữ liệu</b>: HTTP/POST<br/>
 b. <b>Tham số</b></br>
 - ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
 - ```app_id```: String (AppID được cấp bởi Ingame)
