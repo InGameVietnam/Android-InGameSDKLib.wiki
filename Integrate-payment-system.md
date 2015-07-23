@@ -37,7 +37,7 @@
 
     In accordance with each payment method users use, Ingame will send different notifications to Developer’s system.
         
-    In the case the Developer's system does not receive notification of system or Ingame's system sent to Developer's system fails. The system will immediately re-send it 2 times for each next 100 seconds till successful.
+    In the case Ingame System calls to Developer's system fails or received value 0 from Developer's system. The system will immediately re-send it 2 times for each next 100 seconds till successful until Ingame System received value 1.
 
 3.1. <b>Card Payment Method</b>
 
