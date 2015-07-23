@@ -32,7 +32,8 @@
 3. <b>Thông báo được gửi như thế nào?</b>
 
     Tuỳ theo hình thức thanh toán mà tài khoản sử dụng, hệ thống Ingame sẽ gửi các thông báo khác nhau đến hệ thống của Nhà phát triển.
-    Trong trường hợp khi hệ thống của Nhà phát triển không nhận được thông báo của hệ thống Ingame hoặc hệ thống Ingame gởi sang hệ thống Nhà phát triển nhưng không thành công, hệ thống Ingame sẽ ngay lập tức gửi lại thông báo đó 2 lần và nếu vẫn không thành công, hệ thống Ingame sẽ gọi lại 3 lần tiếp theo sau 100 giây.
+   
+   Trong trường hợp hệ thống Ingame gởi sang hệ thống Nhà phát triển nhưng không thành công hoặc nhận được giá trị trả về là 0 từ hệ thống của nhà phát triển. Hệ thống Ingame sẽ ngay lập tức gửi lại thông báo đó 2 lần và nếu vẫn không thành công, hệ thống Ingame sẽ gọi lại 3 lần tiếp theo sau 100 giây cho đến khi nhận được giá trị trả về là 1.
     
     3.1. <b>Hình thức thanh toán Thẻ cào</b>
     
