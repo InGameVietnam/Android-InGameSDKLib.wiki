@@ -41,7 +41,7 @@
 
 3.1. <b>Card Payment Method</b>
 
-a. <b> Protocol</b>: HTTP/POST<br/>
+a. <b> Protocol</b>: HTTP/GET<br/>
 b. <b>Parameters</b></br>
 - ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
 - ```app_id```: String (AppID issued by Ingame)
@@ -65,7 +65,7 @@ b. <b>Parameters</b></br>
 
 3.2. <b>Internet Banking Payment Method</b>
 
-a. <b> Protocol</b>: HTTP/POST<br/>
+a. <b> Protocol</b>: HTTP/GET<br/>
 b. <b>Parameters</b></br>
 - ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
 - ```app_id```: String (AppID issued by Ingame)
@@ -87,7 +87,7 @@ b. <b>Parameters</b></br>
 
 3.3. <b>Google Play Payment Method</b>
 
-a. <b> Protocol</b>: HTTP/POST<br/>
+a. <b> Protocol</b>: HTTP/GET<br/>
 b. <b>Parameters</b></br>
 - ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
 - ```app_id```: String (AppID issued by Ingame)
@@ -109,7 +109,7 @@ b. <b>Parameters</b></br>
 
 3.4. <b>Apple Payment Method</b>
 
-a. <b> Protocol</b>: HTTP/POST<br/>
+a. <b> Protocol</b>: HTTP/GET<br/>
 b. <b>Parameters</b></br>
 - ```status```: Integer (Transaction status: 1 - successful, 0 - failed)
 - ```app_id```: String (AppID issued by Ingame)
