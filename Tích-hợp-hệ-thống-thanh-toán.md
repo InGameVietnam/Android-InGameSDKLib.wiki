@@ -21,6 +21,18 @@
     Hình thức thanh toán này chỉ sử dụng trên các ứng dụng được phát hành trên Google Play.
     Các mệnh giá tuân theo quy định của Google Play.
 
+4. <b>SMS</b>: Là hình thức thanh toán cho phép người dùng nhắn tin trực tiếp đến nhà mạng để thanh toán cho ứng dụng của Nhà phát triển.
+
+   <b> Các mệnh giá (cho tất các các loại thẻ):</b>
+    - 1.000 VND<br/>
+    - 2.000 VND<br/>
+    - 3.000 VND<br/>
+    - 4.000 VND<br/>
+    - 5.000 VND<br/>
+    - 10.000 VND<br/>
+    - 15.000 VND<br/>
+
+
 #####III. Thông báo giao dịch tức thời
 1. <b>Thông báo giao dịch tức thời (Instant Payment Notification - IPN) là gì?</b>
 
@@ -126,6 +138,29 @@ b. <b>Tham số</b></br>
 
 ```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + apple_id + app_secret);```
 
+3.5. <b>Hình thức thanh toán qua SMS điện thoại</b>
+    
+a. <b>Phương thức gởi dữ liệu</b>: HTTP/GET<br/>
+b. <b>Tham số</b></br>
+- ```status```: Integer (Trạng thái giao dịch: 1 - thành côngl, 0 -Thất bại)
+- ```app_id```: String (AppID được cấp bởi Ingame)
+- ```transaction_id```: String (ID của mỗi giao dịch, được tạo ra bởi Ingame)
+- ```transaction_type```: SMS (Loại giao dịch - Thẻ cào, Internet Banking,....) 
+- ```amount```: Float (Lượng tiền giao dịch)
+- ```currency```: String (Đơn vị tiền tệ - VND, USD, ...)
+- ```game_order```: String (Mã code được tạo ra bởi Nhà phát triển, dùng để chứng thực giao dịch)
+- ```country_code```: String (Mã quốc gia - VN)
+- ```response_time```:  String (Thời gian giao dịch)
+- ```user_id```: Integer (Số ID của người dùng)
+- ```username```: String (Tên của người dùng)
+- ```sms_id```: String (Mã phiên giao dịch do nhà mạng cung cấp)
+- ```hash```: String (Mã băm bảo mật nhằm xác nhận thông báo được gửi bởi hệ thống Ingame)
+
+<b>Ghi chú:</b>
+
+```hash = md5(status + app_id + transaction_id + transaction_type + amount + currency + game_order + country_code + response_time + user_id + username + sms_id + app_secret);```
+
+
 #####IV. Xác nhận giao dịch
  1/ <b>Tại sao phải xác nhận giao dịch?</b>
 
@@ -145,7 +180,7 @@ Trong trường hợp ứng dụng bị lộ thông tin về ```app_secret``` v�
 1 - Dữ liệu truy vấn không chính xác, 99 - Hệ thống không thể truy vấn vào thời điểm này.)<br/>
     ```data```: Object (Thông tin giao dịch)<br/>
     ```data.transaction_id```: String (Mã giao dịch)<br/>
-    ```data.type```: String (Loại giao dịch: CARD, BANK, GOOGLE_PLAY)<br/>
+    ```data.type```: String (Loại giao dịch: SMS, CARD, BANK, GOOGLE_PLAY)<br/>
     ```data.amount```: Float (Giá trị giao dịch)<br/>
     ```data.currency```: String (Đơn vị tiền tệ của giao dịch - VND, USD, ...)<br/>
     ```data.game_order```: String (Mã giao dịch do Nhà phát triển cung cấp)<br/>
