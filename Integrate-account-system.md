@@ -5,7 +5,7 @@
 
 #####2. Account Information
 
-<b>URL:</b> https://api.ingamemobi.com/sdk/get_user_info<br/>
+<b>URL:</b> https://portal.vgamemobi.com/vgame/sdk/get_user_info<br/>
 <b>Method:</b> HTTP/POST<br/>
 <b>Parameters:</b><br/>
 ```access_token:``` String(Access token issued by Ingame)<br/>
